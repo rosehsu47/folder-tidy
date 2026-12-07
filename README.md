@@ -6,9 +6,7 @@ Organize a messy Mac folder into category folders by rules. You always see
 the plan first, nothing moves until you confirm, and every move can be
 undone. The UI is in Traditional Chinese.
 
-![整理預覽：檔案依目的地分組，可以逐一改目的地](docs/images/preview.png)
-
-![確認後，檔案搬進各分類資料夾](docs/images/moving.png)
+![示範：選資料夾、掃描、預覽分類、確認搬移、一鍵復原](docs/images/demo.gif)
 
 ## 功能
 
@@ -108,6 +106,10 @@ folder-tidy serve --config ~/.config/folder-tidy/rules.toml --log ~/.config/fold
    - 按**確認搬移**才會真的搬。
 3. **分類設定**：新增或刪除分類，編輯副檔名、檔名關鍵字（可暫時停用）、修改日期條件，以及「不送給 AI」清單。設定會存回規則檔。
 4. **紀錄**：列出每次整理，可以從最近一次開始復原。
+
+![整理預覽：檔案依目的地分組，可以逐一改目的地](docs/images/preview.png)
+
+![確認後，檔案搬進各分類資料夾](docs/images/moving.png)
 
 ## 規則檔格式
 
